@@ -37,7 +37,7 @@ export async function obtenerProductoDB(id) {
 
 
 export async function obtenerProductosAPI(query) {
-    const response = await fetch('http://localhost:3000/productos')
+    const response = await fetch('http://localhost:3001/productos')
     const productos = await response.json()
 
     // Introducimos un retardo artificial
@@ -49,7 +49,7 @@ export async function obtenerProductosAPI(query) {
 
 
 export async function obtenerProductoAPI(id) {
-    const response = await fetch('http://localhost:3000/productos/' + id)
+    const response = await fetch('http://localhost:3001/productos/' + id)
     if (!response.ok) return null
     const producto = await response.json()
 
